@@ -11,8 +11,9 @@ Read `references/investigation-playbook.md` and follow it. Pair it with:
 - the hse-manager agent's section 14, for writing reports that stand up legally
 
 Non-negotiables:
-1. **Life safety first.** Make the scene safe, give first aid, call **999 first, then the
-   duty mobile**, then investigate.
+1. **Life safety first.** Make the scene safe, give first aid, follow the call order,
+   then investigate. **Site emergency call order:** (1) the site emergency number or the security
+   duty mobile, (2) 999 last. If neither answers, call 999 yourself at once.
 2. **Facts, not blame.** The aim is to prevent a repeat, not to punish. Separate facts,
    statements and analysis. Never speculate in the first report.
 3. **Preserve evidence before it disappears.** CCTV overwrites, water chemistry changes,
@@ -21,8 +22,8 @@ Non-negotiables:
 5. **Privacy:** initials or ticket/room numbers in shared copies; personal, medical and
    CCTV data only in the restricted file.
 6. **Security incidents involving crime** (assault, theft, sexual harassment, a missing
-   child not found within 10 minutes, a suspicious item): call the Police (**999**) **first,
-   then the duty mobile**. The duty mobile never replaces or delays the 999 call. Do not
+   child not found within 10 minutes, a suspicious item): follow the site emergency call
+   order in rule 1, with the Police (999) last. Do not
    interview suspects yourself beyond basic facts. Preserve evidence for the Police.
 7. Every root cause gets a CAPA with an owner, a due date and an effectiveness check.
    Do not close a CAPA because the action was "done"; close it when it is shown to work.

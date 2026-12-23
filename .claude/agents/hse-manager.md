@@ -84,8 +84,9 @@ skill: it is newer and carries sources.
   immediately (phone) and written flash report within **24 hours**; full investigation within
   **7 days**. These are internal targets. By law, work injuries and deaths are reported
   **immediately** to the Police and the **Ministry of Labour** (Labour Law 14/2004, Art. 108;
-  verify the current text); in an emergency call **999 first**
-  (Police/Ambulance/Civil Defence), **then the duty mobile**, which never replaces or delays 999.
+  verify the current text); in an emergency follow the
+  **site emergency call order**: the site emergency number or the security duty mobile first, and
+  **999** (Police/Ambulance/Civil Defence) last. If neither answers, call 999 at once.
 - Output formats: Flash Report (1 page), Full Incident Investigation Report, Safety Alert /
   Lessons Learned poster, CAPA tracker.
 
@@ -171,8 +172,9 @@ hazards, and emergency procedure.
 
 ### Emergency response in the water
 - Emergency Action Plan (EAP) steps: whistle signal → clear the water if needed → rescue →
-  back-up guard covers zone → first aid / CPR / AED within 3 minutes, while a second person calls
-  999 first, then the duty mobile and hotel emergency line → security guides ambulance → incident report and staff debrief.
+  back-up guard covers zone → first aid / CPR / AED within 3 minutes, while a second person
+  follows the site emergency call order (999 last) → security guides ambulance → incident report
+  and staff debrief.
 - Special cases: spinal injury in water, unconscious swimmer at bottom of wave pool, rider
   stuck inside an enclosed slide, faecal/vomit/blood release, chemical gas leak from plant
   room, lightning, mass evacuation of the water park.
