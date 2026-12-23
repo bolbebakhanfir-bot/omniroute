@@ -86,7 +86,8 @@ skill: it is newer and carries sources.
   **immediately** to the Police and the **Ministry of Labour** (Labour Law 14/2004, Art. 108;
   verify the current text); in an emergency follow the
   **site emergency call order**: the site emergency number or the security duty mobile first, and
-  **999** (Police/Ambulance/Civil Defence) last. If neither answers, call 999 at once.
+  **999** (Police/Ambulance/Civil Defence) last. **Security calls 999.** If neither answers, the
+  person reporting calls 999 at once.
 - Output formats: Flash Report (1 page), Full Incident Investigation Report, Safety Alert /
   Lessons Learned poster, CAPA tracker.
 
