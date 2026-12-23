@@ -35,7 +35,7 @@
 
 | Standard | Use it for | Notes |
 |---|---|---|
-| **EN 1069-1:2017+A1:2019** | Water slide design and testing | Main EU slide standard |
+| **EN 1069-1:2026** | Water slide design and testing | Main EU slide standard. Replaces 2017+A1:2019 (updated Dec 2026); ask the manufacturer and inspection body which edition they work to |
 | **EN 1069-2:2017** | Slide operation, maintenance and instructions | Your slide operations manual should follow it |
 | **ASTM F2376-24** | Water slide systems: classification through operation | Latest US edition |
 | **ASTM F2461-23** | Aquatic play structures (slides ≤ 1.8 m) | Revision in progress |
@@ -92,13 +92,13 @@
   - beach lifeguard (App. 10)
   - fitness testing (LPS 07)
 - **RLSS UK NPLQ**; **Ellis & Associates** (the 10/20 rule, unannounced VAT audits).
-- **Beach flags (ISO 20712-2 / ILS):**
+- **Beach flags (ILS):**
 
 | Flag | Meaning |
 |---|---|
 | Red/yellow | Patrolled swim zone |
 | Yellow | Medium hazard |
-| Red | High hazard |
+| Red | High hazard. ILS reports that ISO 20712-2 defines red as "do not enter the water" (ISO text not read), so treat red as no swimming |
 | **Double red** | Water closed |
 | **Purple** | Marine pests |
 | Red/white quartered | Evacuation / shark |
@@ -233,6 +233,8 @@ Use the Bird ratio (1 : 10 : 30 : 600) only to show why near-miss reporting matt
 - IAAPA/NSC report: https://iaapa-hosted-files.s3.us-west-2.amazonaws.com/dropbox/NSCReport.pdf
 - Bridal Falls report: https://files.technicalsafetybc.ca/v3/assets/bltdec2ded849740f4d/bltf068c0188c2bef60/67b8c6c2c866268e55c731fd/Tube_Slide_Injury_Investigation_Report.pdf
 - ILS flags: https://cdn.ymaws.com/www.usla.org/resource/resmgr/lifeguard_library/flagwarningstandardsilsfinal.pdf
+- ILS and ISO flag differences: https://www.ilsf.org/library/international-signs-and-beach-safety-flags-is-it-possible-to-achieve-an-international-beach-safety-flag-system/
+- EN 1069-1:2026: https://www.nen.nl/en/nen-en-1069-1-2026-en-355024
 - Qatar jellyfish: https://marhaba.qa/jellyfish-stings-in-qatar-what-to-know-and-do/
 - AHA AED guide: https://cpr.heart.org/-/media/CPR-Files/Training-Programs/AED-Implementation/2023-updates/KJ1683-AED-Guide.pdf
 - Qatar dust data: https://www.data.gov.qa/explore/dataset/fog-dust-storm-and-haze-monthly-occurrence/
