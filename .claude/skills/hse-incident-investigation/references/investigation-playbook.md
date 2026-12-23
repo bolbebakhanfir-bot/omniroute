@@ -35,8 +35,10 @@ Before citing a clause number from any of these in a formal report, check it aga
 
 ### Make safe and stabilise
 1. Make the area safe, close the attraction or zone, and give first aid / AED.
-2. Call **999**. Record who called and the exact time.
-3. Notify the GM / Duty Manager, Security and HSE.
+2. Follow the **site emergency call order**, at the same time as first aid if a second person is there. Record who called and the exact time of each call.
+   1. The site emergency number **or** the security duty mobile.
+   2. **999** last. **Security calls 999.** If neither of the first two answers, call 999 yourself at once.
+3. Notify the GM / Duty Manager and HSE.
 
 ### Secure the scene
 - Cordon the area. Nothing is moved unless it is needed to save life or prevent further harm.
@@ -71,7 +73,8 @@ Use one row per item:
 
 | Who | When | Notes |
 |---|---|---|
-| 999 (Police / Ambulance / Civil Defence) | Immediately for injury, crime, fire or a missing child after 10 min | Record the call time and reference |
+| Site emergency number or security duty mobile | Immediately, first call | Numbers: site emergency contact list |
+| 999 (Police / Ambulance / Civil Defence) | Last in the call order, straight after the first call, for injury, crime, fire or a missing child after 10 min | **Security makes this call.** Record the call time and reference |
 | Police + Labour Department | **Immediately** for a worker's death or work injury | Labour Law 14/2004 Art. 108 |
 | GM, Director of Operations, Security Manager | Immediately for Level 3–4 | Phone first, then the written flash report |
 | Legal / insurer | Level 3–4, any claim or threatened claim | Ask about legal-privilege marking |
@@ -243,13 +246,13 @@ General rules:
 
 | Incident | Key first actions | Evidence | Typical root-cause areas |
 |---|---|---|---|
-| **Lost / missing child (Code Adam)** | Take a description (clothing, wristband, photo from the parent); page "Code Adam"; staff the exits and the beach waterline; check water areas and slide exits first; **call 999 after 10 minutes**; one manager stays with the family | CCTV of the entrances, the last-seen point and the waterfronts; wristband or ticket scans; staff radio log | Wristband system, how parents are briefed, sightlines, exit control, meeting points |
+| **Lost / missing child (Code Adam)** | Take a description (clothing, wristband, photo from the parent); page "Code Adam"; staff the exits and the beach waterline; check water areas and slide exits first; call the site emergency number or the security duty mobile; **security calls 999 after 10 minutes**; one manager stays with the family | CCTV of the entrances, the last-seen point and the waterfronts; wristband or ticket scans; staff radio log | Wristband system, how parents are briefed, sightlines, exit control, meeting points |
 | **Theft (guest or locker)** | Support the guest, record the items and their value, report to Police if the guest wants (or if hotel policy requires) | Locker or key logs, CCTV, access-card logs, staff on duty | Locker design, key control, patrols, signage |
-| **Assault / fight** | Separate the parties, give first aid, call 999, keep the witnesses there | CCTV, statements, bar or alcohol service records | Crowd control, alcohol service policy, staffing at night events |
-| **Sexual harassment / indecent behaviour** | Protect and support the victim; female staff available; call Police; strict confidentiality | CCTV, statements (taken carefully, minimum number of times) | Supervision of changing rooms, CCTV coverage (privacy-compliant), lifeguard and attendant positioning, staff code of conduct |
+| **Assault / fight** | Separate the parties, give first aid, follow the site emergency call order (999 last), keep the witnesses there | CCTV, statements, bar or alcohol service records | Crowd control, alcohol service policy, staffing at night events |
+| **Sexual harassment / indecent behaviour** | Protect and support the victim; female staff available; follow the site emergency call order (Police 999 last); strict confidentiality | CCTV, statements (taken carefully, minimum number of times) | Supervision of changing rooms, CCTV coverage (privacy-compliant), lifeguard and attendant positioning, staff code of conduct |
 | **Staff dishonesty / cash** | Involve HR and Finance; follow the internal audit process; preserve POS and cash-up records | POS logs, cash-up sheets, CCTV, access logs | Segregation of duties, cash-handling SOP |
 | **Trespass / after-hours entry** | Clear the area safely, check the pools and slides for people in the water | Perimeter CCTV, gate and access logs | Perimeter design, lighting, patrol frequency |
-| **Suspicious item / bomb threat** | **Do not touch the item.** No radios or phones within about 15 m. Evacuate outward, call 999, use the bomb-threat checklist for calls | Caller details, time, exact words | Bag-search policy, staff awareness |
+| **Suspicious item / bomb threat** | **Do not touch the item.** No radios or phones within about 15 m. Evacuate outward, follow the site emergency call order (999 last), use the bomb-threat checklist for calls | Caller details, time, exact words | Bag-search policy, staff awareness |
 | **Data / CCTV privacy breach** | Contain it, find out what personal data was exposed, inform Legal | Access logs, export logs | Qatar Personal Data Privacy Protection Law (Law No. 13 of 2016) `[verify current requirements]`; CCTV access control |
 
 **Note on the bomb-threat distance:** the 15 m stand-off is a common rule of thumb, not a confirmed standard. Follow Civil Defence and Police guidance and your site EAP.

@@ -228,8 +228,8 @@ and use the PA with plain instructions. Script: `density`, `egress`.
 - Eyewash and shower within about 10 s walking distance, 15 min flow, tested weekly ○.
 - Shock or correction dose: `dose`. Dose with no bathers, and test before reopening.
 - **Release:** move people upwind and uphill (chlorine is heavier than air), account for everyone, stop
-  ventilation that feeds occupied areas, isolate only if it is possible from outside, 999, meet Civil
-  Defence with the SDS. No entry without breathing apparatus and training. Escape masks are for
+  ventilation that feeds occupied areas, isolate only if it is possible from outside, follow the site
+  emergency call order (999 last), meet Civil Defence with the SDS. No entry without breathing apparatus and training. Escape masks are for
   leaving, not for repair.
 
 ## 15. Environment
