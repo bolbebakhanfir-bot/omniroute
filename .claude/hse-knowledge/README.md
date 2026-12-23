@@ -9,6 +9,9 @@ Put here (PDF, Word, Excel or text):
 - Meryal / Rixos QIN / Azure local SOPs: NOP, EAP, lifeguard manual, whistle codes
 - Qatar permits, Civil Defence certificates, Ministry of Public Health requirements
 
+Engineering methods, limits and calculations are in the `hse-safety-engineering` skill (`.claude/skills/`), not here.
+
 Suggested sub-folders: `brand/`, `iaapa-wwa/`, `manufacturers/`, `site-sops/`, `qatar-regulations/`.
 
-Brand documents are confidential. Keep this repository private.
+**Brand and site documents are confidential. This repository was public on GitHub when checked on 23 December 2026.
+Make it private before you add any document here.**
